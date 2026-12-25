@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper – Connecting…</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;line-height:1.6;color:#222}a{color:#0a58ca}</style>
+</head><body>
+<h1>Connecting your TikTok account…</h1>
+<p id="msg">Sending you back to Paper.</p>
+<script>
+var q = window.location.search;
+if (q.indexOf("code=") !== -1 || q.indexOf("error=") !== -1) {
+  window.location.replace("http://localhost:8765/callback" + q);
+} else {
+  document.getElementById("msg").textContent = "Nothing to do here.";
+}
+</script>
+<p><a href="index.html">Home</a></p>
+</body></html>
